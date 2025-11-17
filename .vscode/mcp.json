@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "mcp-directory-share": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/gleidsonfersanp/workspace/AI/mcp-directory-share/build/index.js"
+      ]
+    }
+  }
+}
